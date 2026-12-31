@@ -4,6 +4,8 @@
 
 ## zuid 0.1.0
 
+CRAN release: 2026-12-11
+
 - Initial CRAN submission.
 - A README and two articles, “Reading what an identifier knows” and “A
   UUID in every alphabet”.

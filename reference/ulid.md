@@ -64,11 +64,11 @@ function of its arguments.
 ``` r
 ulid(2)
 #> <zuid_ulid[2]>
-#> [1] 01M7GDVDHNXEFKHHGN1MEHBE7S 01M7GDVDHNXEFKHHGN1MEHBE7T
+#> [1] 01MB66FXSNE14WHRRJNSXXV0GE 01MB66FXSNE14WHRRJNSXXV0GF
 typeid(2, "user")
 #> <zuid_typeid[2]>
-#> [1] user_01m7gdvdhpekqtah7sxqyx6wk0 user_01m7gdvdhpekr9ychfhcj0bq8p
+#> [1] user_01mb66fxspegrvnxvr3yb5ewd1 user_01mb66fxspegs87grdmtx1nr22
 upid(2, "user")
 #> <zuid_upid[2]>
-#> [1] user_2aky3rhq2rr567fff3fi2a user_2aky3rhqdxg23gvpgsi24a
+#> [1] user_2algstzriu3npdvmmgiyfa user_2algstzrgbs4i4wqppicia
 ```

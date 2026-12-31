@@ -73,10 +73,10 @@ element with no numbers encodes as `""`, as the specification says, and
 ``` r
 nanoid(2)
 #> <zuid_nanoid[2]>
-#> [1] suHPOfAJ_CeTkn_bcvSyh FCaQHFV30ARfTjnLyd_2L
+#> [1] -auvni5V4qCISFCDcf-nv 3pB6tVFIad6_xhLKSVn3_
 nanoid(2, size = 10, alphabet = "0123456789abcdef")
 #> <zuid_nanoid[2]>
-#> [1] 6085e48177 4f192bbbea
+#> [1] fda9971c0a 98766af45a
 sqids(c(1, 2, 3))
 #> <zuid_sqids[3]>
 #> [1] Uk gb Ef

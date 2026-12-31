@@ -84,11 +84,11 @@ layout's generator at the new time, which may repeat values made before.
 ``` r
 xid(2)
 #> <zuid_xid[2]>
-#> [1] dbt17p9mr2thhkobb2ug dbt17p9mr2thhkobb2v0
+#> [1] dcr60fp1reh1hthbqjc0 dcr60fp1reh1hthbqjcg
 objectid(2)
 #> <zuid_objectid[2]>
-#> [1] 6afa13e543675896c0fb7ad3 6afa13e543675896c0fb7ad4
+#> [1] 6b36603f22de53915f38751d 6b36603f22de53915f38751e
 snowflake(2, id_layout("twitter"), list(datacenter = 1, worker = 7))
 #> <zuid_snowflake[2]>
-#> [1] 2122062032554586112 2122062032554586113
+#> [1] 2138636690443628544 2138636690443628545
 ```

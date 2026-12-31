@@ -95,12 +95,12 @@ works. Version 2 is not generated: RFC 9562 leaves it to DCE Security.
 ``` r
 uuid(3)
 #> <zuid_uuid[3]>
-#> [1] 01a1e0dd-b69c-703c-b44a-854fe304b9c8 01a1e0dd-b69c-703d-a8b2-8b4b1964899e
-#> [3] 01a1e0dd-b69c-703e-a0bc-5eb637501a5d
+#> [1] 01a2cc67-f7a3-706e-9d0b-52824519fdab 01a2cc67-f7a3-706f-b322-f4747ede74b5
+#> [3] 01a2cc67-f7a3-7070-ab02-0e9e486770fe
 uuid(2, version = 4)
 #> <zuid_uuid[2]>
-#> [1] fa9ead18-2528-47eb-9f09-927ffd890984 cbb43c90-a9f4-4897-8f78-199bbef8f33d
+#> [1] 74b60874-08e4-4dbd-ba07-6d146a99b387 664cce4f-eaab-46f7-bead-e5ffe2cac9c9
 uuid(version = 7, time = as.POSIXct("2022-02-22 19:22:22", tz = "UTC"))
 #> <zuid_uuid[1]>
-#> [1] 017f22e2-79b0-711d-b85b-4dad6b337fb5
+#> [1] 017f22e2-79b0-7427-a934-866b7b5f8d74
 ```

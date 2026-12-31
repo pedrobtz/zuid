@@ -62,7 +62,7 @@ zuid_info()
 #> [1] 1.645558e+12
 #> 
 #> $state$uuid7_counter
-#> [1] 285
+#> [1] 1063
 #> 
 #> $state$uuid1_last_ticks
 #> [1] NA
@@ -71,7 +71,7 @@ zuid_info()
 #> [1] NA
 #> 
 #> $state$ulid_last_ms
-#> [1] 1.794774e+12
+#> [1] 1.798726e+12
 #> 
 #> 
 ```

@@ -84,11 +84,11 @@ given both `time` and `random` is a pure function of its arguments.
 ``` r
 scru128(2)
 #> <zuid_scru128[2]>
-#> [1] 03h8ra2jdb4fdakwnhx5r2e4s 03h8ra2jdb4fdakwnhznkzkhh
+#> [1] 03hionvcjhb40g73nmi1m0ouq 03hionvcjhb40g73nmjgqmav3
 scru64(2, node = 42, node_bits = 8)
 #> <zuid_scru64[2]>
-#> [1] 0w65mme0s3t8 0w65mme0s3t9
+#> [1] 0w8pffpnpwpa 0w8pffpnpwpb
 ksuid(2)
 #> <zuid_ksuid[2]>
-#> [1] 3M9sCHNllOPlSJmxEKYgK9UBVXO 3M9sCFldg5ETWKd7ey8A77OAlRi
+#> [1] 3OF3sgreMZHyfOpFYuqoG1tOosK 3OF3shJR7IzW2SjyEli0VUBUpTH
 ```
